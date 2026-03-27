@@ -1,7 +1,4 @@
 # AI x Movie Tools
-#### By Saqlain Alam Artas
-#### Location: Tetovo, North Macedonia
-#### Date Recorded: 16th January, 2026
 #### Video Demo:  <[CLICK](https://youtu.be/GpGSKMJXpSg)>
 
 
